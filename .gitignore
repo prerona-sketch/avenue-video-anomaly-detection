@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dataset
+training_videos/
+testing_videos/
+training_vol/
+testing_vol/
+ground_truth_demo/
+
+# Trained model weights
+*.pth
+*.pt
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Local environment files
+.env
